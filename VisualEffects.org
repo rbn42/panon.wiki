@@ -1,8 +1,8 @@
 ** Visual Effects
 
-Visual effects shipped along with panon are stored in [[plasmoid/contents/shaders/]]. Panon can also load visual effects stored in =~/.local/share/panon/=.
+Visual effects installed along with panon are stored in [[../blob/master/plasmoid/contents/shaders/][here]]. Panon can also load visual effects stored in =~/.local/share/panon/=.
 
-A visual effect consists of a single main shader file with its name ended with =.frag=, like [[../blob/master/plasmoid/contents/shaders/solid.frag][solid.frag]], or a folder, like [[file:plasmoid/contents/shaders/spectrogram][spectrogram/]], with the following struture.
+A visual effect may consist of a single main shader file with its name ended with =.frag=, like [[../blob/master/plasmoid/contents/shaders/solid.frag][solid.frag]], or a folder, like [[../blob/master/plasmoid/contents/shaders/spectrogram][spectrogram/]], with the following struture.
 - effect folder
   - image.frag, is the main shader file, must exist.
   - buffer.frag, draws to the buffer(iChannel2), is optional.

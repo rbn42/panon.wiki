@@ -54,7 +54,7 @@ Which will be translated into
 #+END_SRC
 *** Debugging Shaders
 
-Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you have install =plasma-sdk=,  and start plasmoidviewer in a console. 
+Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you need to install =plasma-sdk=,  and start plasmoidviewer in a console. 
 
 #+BEGIN_SRC sh
 #Providing plasma-sdk is installed

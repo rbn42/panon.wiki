@@ -1,8 +1,8 @@
 ** Visual Effects
 
-Visual effects are stored in [[kde/plasmoid/contents/shaders/]]. You can create your own visual effects in =~/.local/share/panon/=.
+Visual effects shipped along with panon are stored in [[plasmoid/contents/shaders/]]. Panon can also load visual effects stored in =~/.local/share/panon/=.
 
-A visual effect consists of a single main shader file with its name ended with =.frag=, like [[kde/plasmoid/contents/shaders/solid.frag][solid.frag]], or a folder, like [[file:kde/plasmoid/contents/shaders/spectrogram][spectrogram/]], with the following struture.
+A visual effect consists of a single main shader file with its name ended with =.frag=, like [[../blob/master/plasmoid/contents/shaders/solid.frag][solid.frag]], or a folder, like [[file:plasmoid/contents/shaders/spectrogram][spectrogram/]], with the following struture.
 - effect folder
   - image.frag, is the main shader file, must exist.
   - buffer.frag, draws to the buffer(iChannel2), is optional.
@@ -57,7 +57,6 @@ Which will be translated into
 Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you have install =plasma-sdk=,  and start plasmoidviewer in a console. 
 
 #+BEGIN_SRC sh
-cd ./kde/
 #Providing plasma-sdk is installed
 plasmoidviewer --applet ./plasmoid/
 #+END_SRC

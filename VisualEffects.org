@@ -18,7 +18,7 @@ Shadertoy.com is a cross-browser online community and tool for creating and shar
 
 Panon's shader API is designed to be similar to shadertoy.com. Many of the works can be copied directly to panon, providing you add =#version 130= to the shader file's first line. [[https://github.com/rbn42/panon-effects/blob/master/effects/example-shadertoy.frag][example-shadertoy.frag]] is such an example. But all these works were designed to show in browsers, so they won't look good in tiny space like a panel.
 
-These shadertoy-like uniforms are provided. 
+These shadertoy-like uniforms are provided by panon. 
 | Uniform Name       | Description                                                                                                                                               |
 |--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | iResolution        | Width and heigh of the applet                                                                                                                             |

@@ -60,4 +60,4 @@ plasmoidviewer --applet ./plasmoid/
 In plasmoidviewer, go to the configuration window and choose your own visual effect. 
 Then plasmoidviewer will run your visual effect and show the errors, if exist, in the console.
 ** Publish a visual effect
-You can share your visual effect by publish it on [[https://store.kde.org/product/add][store.kde.org]], under "Linux/Unix Desktops > Desktop Extensions > KDE Extensions > Panon Shader" category. So that other people can install your effect through the =Doawload New Effects= dialog.
+You can share your visual effect by [[https://store.kde.org/product/add][publish it on store.kde.org]], under "Linux/Unix Desktops > Desktop Extensions > KDE Extensions > Panon Shader" category. So that other people can install your effect through the =Doawload New Effects= dialog.

@@ -32,7 +32,7 @@ These shadertoy-like uniforms are provided by panon.
 Both =image.frag= (or the single main shader) and =buffer.frag= can access these uniforms.
 
 ** Arguments
-meta.json contains a JSON list like this. 
+   Arguments exposed to the users in the configuration dialog are declared in meta.json. meta.json contains a JSON list like this. 
 #+BEGIN_SRC js
 {
   "arguments":[{

@@ -31,12 +31,12 @@ A visual effect may consist of a single main shader file with its name ended wit
 Both =image.frag= (or the single main shader) and =buffer.frag= can access these uniforms.
 
 ** Arguments
-   Arguments exposed the configuration dialog are declared in meta.json. meta.json contains a JSON list like this. 
+   Arguments exposed in the configuration dialog are declared in meta.json. meta.json contains a JSON list like this. 
 #+BEGIN_SRC js
 {
   "arguments":[{
     "name":"arg_name",
-    "default":1,
+    "default":3,
     "type":"int"
   }]
 }
@@ -47,11 +47,10 @@ Both =image.frag= (or the single main shader) and =buffer.frag= can access these
 #+END_SRC
 Which will be translated (by [[../blob/master/panon/effect/build_shader_source.py][build_shader_source.py]]) into
 #+BEGIN_SRC c
-#define NAME 1
+#define NAME 3
 #+END_SRC
 ** Debugging
    Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you need to install =plasma-sdk=,  and start plasmoidviewer in a console. 
-
 #+BEGIN_SRC sh
 #Providing plasma-sdk is installed
 plasmoidviewer --applet ./plasmoid/

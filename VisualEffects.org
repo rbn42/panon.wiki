@@ -8,7 +8,7 @@ A visual effect may consist of a single main shader file with its name ended wit
   - [[#arguments][meta.json]], declares the arguments for the user, is optional.
   - texture.png, a static image to be used as a texture(iChannel3), is optional.
 
-*** Shader API and Shadertoy.com
+** Shader API and Shadertoy.com
 
 [[https://gamedevelopment.tutsplus.com/tutorials/a-beginners-guide-to-coding-graphics-shaders--cms-23313][What is a shader? And a turtorial for beginners.]]
 
@@ -31,7 +31,7 @@ These shadertoy-like uniforms are provided by panon.
 | iChannelResolution | Input channels' width and height                                                                                                                          |
 Both =image.frag= (or the single main shader) and =buffer.frag= can access these uniforms.
 
-*** Arguments
+** Arguments
 meta.json contains a JSON list like this. 
 #+BEGIN_SRC js
 {
@@ -50,8 +50,7 @@ Which will be translated (by [[../blob/master/panon/effect/build_shader_source.p
 #+BEGIN_SRC c
 #define NAME 1
 #+END_SRC
-*** Debugging Shaders
-
+** Debugging
 Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you need to install =plasma-sdk=,  and start plasmoidviewer in a console. 
 
 #+BEGIN_SRC sh
@@ -60,3 +59,5 @@ plasmoidviewer --applet ./plasmoid/
 #+END_SRC
 In plasmoidviewer, go to the configuration window and choose your own visual effect. 
 Then plasmoidviewer will run your visual effect and show the errors, if exist, in the console.
+** Publish a visual effect
+You can share your visual effect by publish it on [[https://store.kde.org/product/add][store.kde.org]], under "Linux/Unix Desktops > Desktop Extensions > KDE Extensions > Panon Shader" category. So that other people can install your effect through the =Doawload New Effects= dialog.

@@ -53,7 +53,7 @@ Which will be translated (by [[../blob/master/panon/effect/build_shader_source.p
    Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you need to install =plasma-sdk=,  and start plasmoidviewer in a console. 
 #+BEGIN_SRC sh
 #Providing plasma-sdk is installed
-plasmoidviewer --applet ./plasmoid/
+$ plasmoidviewer --applet ./plasmoid/
 #+END_SRC
 In plasmoidviewer, go to the configuration window and choose your own visual effect. 
 Then plasmoidviewer will run your visual effect and show the errors, if exist, in the console.

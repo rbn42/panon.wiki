@@ -9,14 +9,13 @@ A visual effect may consist of a single main shader file with its name ended wit
   - texture.png, a static image to be used as a texture(iChannel3), is optional.
 
 ** Shader API and Shadertoy.com
+   [[https://gamedevelopment.tutsplus.com/tutorials/a-beginners-guide-to-coding-graphics-shaders--cms-23313][What is a shader? And a turtorial for beginners.]]
 
-[[https://gamedevelopment.tutsplus.com/tutorials/a-beginners-guide-to-coding-graphics-shaders--cms-23313][What is a shader? And a turtorial for beginners.]]
+   Shadertoy.com is a cross-browser online community and tool for creating and sharing shaders through WebGL, from where you can find many wonderful works shared by kind people. By default, these works are licensed under [[https://www.shadertoy.com/terms][a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License]]. And [[https://www.shadertoy.com/view/Md23DV][here]] is an interactive tutorial for shadertoy.com.
 
-Shadertoy.com is a cross-browser online community and tool for creating and sharing shaders through WebGL, from where you can find many wonderful works shared by kind people. By default, these works are licensed under [[https://www.shadertoy.com/terms][a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License]]. And [[https://www.shadertoy.com/view/Md23DV][here]] is an interactive tutorial for shadertoy.com.
+   Panon's shader API is designed to be similar to shadertoy.com. Many of the works can be copied directly to panon, providing you add =#version 130= to the shader file's first line. [[https://github.com/rbn42/panon-effects/blob/master/effects/example-shadertoy.frag][example-shadertoy.frag]] is such an example. But all these works were designed to show in browsers, so they won't look good in tiny space like a panel.
 
-Panon's shader API is designed to be similar to shadertoy.com. Many of the works can be copied directly to panon, providing you add =#version 130= to the shader file's first line. [[https://github.com/rbn42/panon-effects/blob/master/effects/example-shadertoy.frag][example-shadertoy.frag]] is such an example. But all these works were designed to show in browsers, so they won't look good in tiny space like a panel.
-
-These shadertoy-like uniforms are provided by panon. 
+   These shadertoy-like uniforms are provided by panon. 
 | Uniform Name       | Description                                                                                                                                               |
 |--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | iResolution        | Width and heigh of the applet                                                                                                                             |

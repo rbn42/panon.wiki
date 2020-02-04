@@ -48,7 +48,7 @@ meta.json contains a JSON list like this.
 #+BEGIN_SRC c
 #define NAME $arg_name
 #+END_SRC
-Which will be translated into
+Which will be translated (by [[../blob/master/panon/panon/effect/build_shader_source.py][build_shader_source.py]]) into
 #+BEGIN_SRC c
 #define NAME 1
 #+END_SRC

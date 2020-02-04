@@ -6,3 +6,25 @@ alter the following part and add the line marked below:
     Plasmoid.preferredRepresentation: Plasmoid.compactRepresentation
  ++ Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
 #+END_SRC
+
+** Cannot load =Visual Effects= section in the configuration dialog
+If your KDE Framework version is lower than 5.63, then your system will not provide a qml component required by panon. Please remove them manually [[../blob/master/plasmoid/contents/ui/config/ConfigEffect.qml][ConfigEffect.qml]].
+
+#+BEGIN_SRC qml
+import org.kde.newstuff 1.1 as NewStuff
+#+END_SRC
+
+#+BEGIN_SRC qml
+    NewStuff.Button {
+        downloadNewWhat: i18n("Effects")
+        configFile: Utils.get_root() + "/config/panon.knsrc"
+        onChangedEntriesChanged:{
+            /*
+             * Triggers the executable DataSource to execute this line again: 
+             * if(shaderOptions.count<1)return[sh_get_visual_effects]
+             * So that the list model shaderOptions will be refreshed.
+             */
+            shaderOptions.clear()
+        }
+    }
+#+END_SRC

@@ -7,8 +7,8 @@ alter the following part and add the line marked below:
  ++ Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
 #+END_SRC
 
-** Cannot load =Visual Effects= section in the configuration dialog
-If your KDE Framework version is lower than 5.63, your system will not provide a qml component =NewStuff.Button= required by panon. There are 2 solutions.
+** Cannot load the =Visual Effects= page in the configuration dialog
+If your KDE Framework version is lower than 5.63, your system will not provide a qml component =NewStuff.Button= required by the =Visual Effects= page. There are 2 solutions.
 1. Downgrade panon to version 0.3.1, which does not require this component.
 2. Remove the component manually from [[../blob/master/plasmoid/contents/ui/config/ConfigEffect.qml][ConfigEffect.qml]].
 #+BEGIN_SRC qml

@@ -2,7 +2,7 @@
 To achieve background transparency, after installing panon, go to ~/.local/share/plasma/plasmoids/panon/contents/ui/main.qml in your home directory,
 alter the following part and add the line marked below:
 
-#+BEGIN_SRC sh
+#+BEGIN_SRC qml
     Plasmoid.preferredRepresentation: Plasmoid.compactRepresentation
  ++ Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
 #+END_SRC

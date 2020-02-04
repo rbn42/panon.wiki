@@ -4,7 +4,7 @@ Screenshots
 
 ![](960.gif)
 
-![latte](https://github.com/rbn42/panon-effects/wiki/images/bar1ch-glow.webp)
+![latte](https://github.com/rbn42/panon-effects/wiki/images/latte.webp)
 
 Youtube
 =======

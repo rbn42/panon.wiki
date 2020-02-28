@@ -21,7 +21,7 @@ A visual effect may consist of a single main shader file with its name ended wit
    - iTime : float
    - iTimeDelta : float
    - iBeat : float
-     - If iBeat > 0, then this frame is a beat, otherwise not. Provided by aubio. See [[https://github.com/rbn42/panon-effects/blob/master/effects/example-iBeat][example-iBeat/]]. Currently, it is only avaible when using pulseaudio as the back-end. To use this uniform, you must install python-aubio.
+     - If iBeat > 0, then this frame is a beat, otherwise not. Provided by aubio. See [[https://github.com/rbn42/panon-effects/blob/master/effects/example-iBeat][example-iBeat/]]. This uniform is not available before panon 0.4.1, and it is only available when using pulseaudio as the back-end. To use this uniform, you must install python-aubio.
    - iFrame : int
    - iMouse : vec4
      - Mouse position. [[https://github.com/rbn42/panon-effects/blob/master/effects/example-iMouse.frag][This example]] shows how to use it.

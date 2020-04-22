@@ -49,7 +49,7 @@ Both =image.frag= (or the single main shader) and =buffer.frag= can access these
   }]
 }
 #+END_SRC
-"type" can be "int", "double" or "bool". A decalred argument can be used in a shader file's macros, like 
+A decalred argument can be used in a shader file's macros, like 
 #+BEGIN_SRC c
 #define NAME $arg_name
 #+END_SRC
@@ -57,6 +57,8 @@ Which will be translated (by [[../blob/master/panon/effect/build_shader_source.p
 #+BEGIN_SRC c
 #define NAME 3
 #+END_SRC
+*** Types of arguments
+"type" can be "int", "double", "bool" or "color". Arguments of "color" type will be translated into vec4 in glsl.
 ** Debugging
    Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you need to install =plasma-sdk=,  and start plasmoidviewer in a console. 
 #+BEGIN_SRC sh

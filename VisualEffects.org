@@ -59,6 +59,10 @@ Which will be translated (by [[../blob/master/panon/effect/build_shader_source.p
 #+END_SRC
 *** Types of arguments
 "type" can be "int", "double", "bool" or "color". Arguments of "color" type will be translated into vec4 in glsl.
+
+** Util functions
+   There are 2 libraries provided. hsluv-glsl by William Malo ( https://github.com/williammalo ) and hsv2rgb from ( https://gist.github.com/patriciogonzalezvivo/114c1653de9e3da6e1e3 ). They can be used to convert hsluv and hsv colors into rgb colors. With these 2 libraries, I created the function =vec3 getRGB(double x)=, =x= is expected to range from 0 to 1. =getRGB(x)= can be used to generate the color defined by user's color space configurations.
+
 ** Debugging
    Neither KDE Panel nor Latte-Dock shows the errors caused by the shaders. To catch the error messages, you need to install =plasma-sdk=,  and start plasmoidviewer in a console. 
 #+BEGIN_SRC sh

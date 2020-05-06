@@ -55,7 +55,7 @@ A decalred argument can be used in a shader file's macros, like
 #+END_SRC
 Which will be translated (by [[../blob/master/panon/effect/build_shader_source.py][build_shader_source.py]]) into
 #+BEGIN_SRC c
-#define NAME 3
+#define NAME int(3)
 #+END_SRC
 *** "type"s of arguments
 | Name              | Shown as    | Will be translated into | Introduced by |

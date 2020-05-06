@@ -57,14 +57,14 @@ Which will be translated (by [[../blob/master/panon/effect/build_shader_source.p
 #+BEGIN_SRC c
 #define NAME 3
 #+END_SRC
-*** Types of arguments
-"type" can be, 
-| Name     | Will be translated into | Introduced by |
-|----------+-------------------------+---------------|
-| "int"    | int                     | panon 0.3.0   |
-| "bool"   | bool                    | panon 0.3.0   |
-| "color"  | vec4                    | panon 0.4.1   |
-| "double" | double                  | panon 0.3.0   |
+*** "type"s of arguments
+| Name              | Shown as    | Will be translated into | Introduced by |
+|-------------------+-------------+-------------------------+---------------|
+| "bool"            | CheckBox    | bool                    | panon 0.3.0   |
+| "color"           | ColorButton | vec4                    | panon 0.4.1   |
+| "double" (legacy) | TextField   | float                   | panon 0.3.0   |
+| "float"           | TextField   | float                   | panon 0.4.2   |
+| "int"             | TextField   | int                     | panon 0.3.0   |
 
 ** Util functions
    There are 2 libraries provided. hsluv-glsl by William Malo ( https://github.com/williammalo ) and hsv2rgb from ( https://gist.github.com/patriciogonzalezvivo/114c1653de9e3da6e1e3 ). They can be used to convert hsluv and hsv colors into rgb colors. With these 2 libraries, I created the function =vec3 getRGB(double x)=, =x= is expected to range from 0 to 1. =getRGB(x)= can be used to generate the color defined by user's color space configurations.

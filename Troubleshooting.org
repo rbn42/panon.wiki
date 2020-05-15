@@ -38,5 +38,5 @@ import org.kde.newstuff 1.1 as NewStuff
 1. Restarting plasma-shell or latte-dock
 2. Logging out the Plasma session
  
-I never see this error on my system, but I guess plasma will find the module after restarted.
+I never see this error on my system, but I guess plasma will be able to find the module after restarted.
 

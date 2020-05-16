@@ -31,12 +31,11 @@ import org.kde.newstuff 1.1 as NewStuff
 
 ** Module "QtWebSockets" is not installed
    
-   This error has been mentioned in the comments of https://store.kde.org/p/1326546/ and in https://github.com/rbn42/panon/issues/27.
+   This error has been mentioned in tj-wolf's comments in https://store.kde.org/p/1326546/ and in https://github.com/rbn42/panon/issues/27.
 
-   If you see this error after installed =qt5-websockets=, you can try 
+I guess plasma will be able to find the module after restarted. If you encounter this error after installed =qt5-websockets=, you can try 
 
-1. Restarting plasma-shell or latte-dock
-2. Logging out the Plasma session
+1. Restart plasma-shell or latte-dock.
+2. Logout the Plasma session.
  
-I never see this error on my system, but I guess plasma will be able to find the module after restarted.
 

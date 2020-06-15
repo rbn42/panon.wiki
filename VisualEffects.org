@@ -49,7 +49,7 @@ Both =image.frag= (or the single main shader) and =buffer.frag= can access these
   }]
 }
 #+END_SRC
-A decalred argument can be used in a shader file's macros, like 
+A decalred argument can be referenced in a shader file's macros, like 
 #+BEGIN_SRC c
 #define NAME $arg_name
 #+END_SRC

@@ -1,5 +1,6 @@
 Visual effects installed along with panon can be found [[../blob/master/plasmoid/contents/shaders/][here]]. Visual effects installed through the =Download New Effects= dialog can be found in =~/.local/share/panon/=, and you can create your own visual effects in the same folder.
 
+Shaders are written in GLSL language.
 A visual effect may consist of a single main shader file with its name ended with =.frag=, like [[../blob/master/plasmoid/contents/shaders/solid.frag][solid.frag]], or a folder, like [[../blob/master/plasmoid/contents/shaders/spectrogram][spectrogram/]], with the following struture.
 - effect folder
   - image.frag, is the main shader file, must exist.
